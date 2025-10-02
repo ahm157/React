@@ -5,7 +5,9 @@ function App() {
   return (
     <GenButton flavor={ButtonFlavor.Solid}>
       <GenIcon icon={Icon.Camera}></GenIcon>
+      <GenIcon icon={Icon.Camera}></GenIcon>
     </GenButton>
+    
   );
 }
 
